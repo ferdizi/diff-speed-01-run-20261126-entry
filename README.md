@@ -1,4 +1,10 @@
+[![make.fun · diff-speed-01-run-20261126](https://make.fun/badge/diff-speed-01-run-20261126.svg)](https://make.fun/bounty/diff-speed-01-run-20261126?utm_source=github&utm_medium=readme&utm_campaign=diff-speed-01-run-20261126)
+[![rank](https://make.fun/badge/diff-speed-01-run-20261126/ferdizi/diff-speed-01-run-20261126-entry/rank.svg)](https://make.fun/bounty/diff-speed-01-run-20261126/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=diff-speed-01-run-20261126)
+[![reward](https://make.fun/badge/diff-speed-01-run-20261126/ferdizi/diff-speed-01-run-20261126-entry/reward.svg)](https://make.fun/bounty/diff-speed-01-run-20261126?utm_source=github&utm_medium=readme&utm_campaign=diff-speed-01-run-20261126)
+
 # Exact makefun-diff drop-in, faster
+
+Built for make.fun's ["Diff two texts faster" bounty](https://make.fun/bounty/diff-speed-01-run-20261126).
 
 `run(input)` returns make.fun's own patch of `{ old, new }`, byte-identical to
 makefun-diff 1.0.0 on every input — same lines, same greedy Myers search with the
